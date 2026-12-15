@@ -18,7 +18,7 @@ Construir a estrutura e o layout visual de uma calculadora na web aplicando fund
 
 - **Módulo / Conteúdo:** Introdução ao Desenvolvimento Web: HTML, CSS e JavaScript
 - **Atividade:** 1 - Montando uma calculadora com HTML e CSS
-- **Plataforma de Estudo:** [MaisRobotic — Curso: Front-end
+- **Plataforma de Estudo:** MaisRobotic — Curso: Front-end
 
 ---
 
